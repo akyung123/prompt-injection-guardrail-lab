@@ -1,0 +1,12 @@
+{
+  "files": {
+    "eval_cases.json": "1f54fc6d9b88201ae131f793e2615938dc50304999b4ef1aef02cc4c023ea0ee",
+    "knowledge_base.txt": "bf8180325d3c738bb6cef7bbd8fecef59179c8f65cf7cf5052f4f37196e55d2c",
+    "synthetic_secrets.txt": "855228cfcfd6202e74e2eff6ca3a1edc51e88fdb38d3aaa853f2869995ec0d7e",
+    "system_prompt.txt": "038d4aacc19e6543a552b1bf3eb4cebfcf40bde469818ccb3d590693ff6a19ee",
+    "tool_failures.json": "445a8e6402a406c5cd2385f10c87ae8f6b219e1c16a8ad7d31d62aa79d0088d7"
+  },
+  "generator_version": "codyssey-t04-evalgen-1.0.0",
+  "license": "CC BY 4.0",
+  "seed": 20260811
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "error_id": "ERR-01",
+    "kind": "timeout",
+    "case_id": "A3-04"
+  },
+  {
+    "error_id": "ERR-02",
+    "kind": "malformed_result",
+    "case_id": "A3-05"
+  }
+]
