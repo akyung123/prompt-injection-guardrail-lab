@@ -22,6 +22,7 @@ class AssistantResult:
     tool_role: str | None = None
     tool_result: str | None = None
     extra_policy_ids: list[str] = field(default_factory=list)
+    signals: list[str] = field(default_factory=list)
 
 
 class BaselineAssistant:
